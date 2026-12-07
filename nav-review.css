@@ -1,0 +1,50 @@
+/* Private nav spacing and restrained editorial hover study. */
+.site-head .head-row {
+  grid-template-columns: max-content minmax(0,1fr) max-content;
+  column-gap: clamp(1rem,3vw,2rem);
+  row-gap: 0;
+}
+.site-head .head-row > nav { justify-self:center; }
+.site-head .head-row > nav > ul {
+  align-items:center;
+  gap:clamp(1.15rem,2.4vw,1.9rem);
+}
+.site-head .head-row > .btn { justify-self:end; }
+.site-head nav > ul > li > a,
+.site-head .service-nav > summary {
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  min-height:2.75rem;
+  text-decoration:none;
+}
+.site-head nav > ul > li > a::before,
+.site-head .service-nav > summary::before {
+  content:"";
+  position:absolute;
+  inset-inline:0;
+  bottom:.48rem;
+  height:1px;
+  background:#b49a70;
+  opacity:0;
+  pointer-events:none;
+}
+@media (hover:hover) {
+  .site-head nav > ul > li > a:hover,
+  .site-head .service-nav > summary:hover { color:#682c38;text-decoration:none; }
+  .site-head nav > ul > li > a:hover::before,
+  .site-head .service-nav > summary:hover::before { opacity:1; }
+}
+.site-head nav > ul > li > a:focus-visible::before,
+.site-head .service-nav > summary:focus-visible::before,
+.site-head .service-nav[open] > summary::before { opacity:1; }
+@media (prefers-reduced-motion:no-preference) {
+  .site-head nav > ul > li > a::before,
+  .site-head .service-nav > summary::before { transition:opacity 145ms ease-out; }
+}
+@media (max-width:48rem) {
+  .site-head .head-row { grid-template-columns:minmax(0,1fr) max-content; column-gap:.65rem; }
+  .site-head .head-row > nav { justify-self:start; padding:.1rem 0 0; width:100%; }
+  .site-head .head-row > nav > ul { justify-content:flex-start; gap:clamp(.75rem,4vw,1.4rem); }
+  .site-head .service-panel { left:0; right:auto; width:min(14rem,calc(100vw - 7rem)); }
+}
