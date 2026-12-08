@@ -48,3 +48,8 @@
   .site-head .head-row > nav > ul { justify-content:flex-start; gap:clamp(.75rem,4vw,1.4rem); }
   .site-head .service-panel { left:0; right:auto; width:min(14rem,calc(100vw - 7rem)); }
 }
+
+.site-head .logo .brand-name{display:block;white-space:nowrap}.site-head .logo .brand-name i{font-size:.65em;font-weight:500}.site-head .logo small{width:fit-content;margin-top:.2rem;padding-top:.22rem;border-top:1px solid #b49a70;font-family:Baskerville,Georgia,serif;font-weight:400;letter-spacing:.14em;word-spacing:.12em}
+.site-head nav>ul>li>a,.site-head .service-nav>summary{font-family:Baskerville,Georgia,serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em;word-spacing:.05em}.site-head nav>ul>li>a[aria-current=page]::before{opacity:1}
+.studio-tagline span,.studio-tagline em{display:block}.studio-tagline em{color:#682c38}.studio-tagline{font-size:clamp(2.75rem,5.4vw,5.35rem)!important}
+@media(max-width:48rem){.site-head .head-row>nav{grid-column:1/-1}.site-head .head-row>nav>ul{flex-wrap:wrap;column-gap:clamp(.65rem,3.3vw,1.35rem);row-gap:0}.site-head nav>ul>li>a,.site-head .service-nav>summary{font-size:.85rem}}
