@@ -1,0 +1,55 @@
+/* The Polley Edit, Home and Meet Amanda. Shared by the two candidate pages only. */
+:root{--cream:#f6f0e7;--cream-solid:#f7f1e9;--coffee:#2c201d;--wine:#60242e;--gold:#987642;--gold-line:#b49862;--layout:min(90rem,calc(100% - clamp(2rem,8vw,8rem)));--heading:"Bodoni Moda","Cormorant Garamond",Georgia,serif;
+--text:"DM Sans",system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--coffee);font:1rem/1.55 var(--text);overflow-wrap:break-word}
+a{color:inherit}a:focus-visible,summary:focus-visible{outline:3px solid var(--wine);outline-offset:4px}
+h1,h2,h3,.brand{font-family:var(--heading);font-weight:600;line-height:1.04}h1,h2,h3,p,figure{margin:0}
+img{display:block;max-width:100%;height:auto}
+.measure{width:var(--layout);margin-inline:auto}
+.skip,.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.skip:focus{z-index:2;position:fixed;clip-path:none;width:auto;height:auto;margin:0;padding:1rem;inset-block-start:1rem;inset-inline-start:1rem;background:white}
+.site-head,.site-footer{background:var(--cream-solid)}.head-row{display:flex;gap:clamp(1rem,4vw,4rem);align-items:center;justify-content:space-between;min-height:6rem;padding-block:1rem}
+.about .site-head .head-row{border-bottom:1px solid var(--gold-line)}
+.brand{text-decoration:none;white-space:nowrap;font-size:clamp(1.9rem,3.2vw,3.5rem)}
+.brand small{display:block;font:500 clamp(.65rem,1.1vw,.83rem)/1.2 var(--text);letter-spacing:.26em;text-transform:uppercase;margin-top:.6rem}
+nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(.7rem,2.6vw,2.1rem);flex-wrap:wrap}
+nav a,nav summary{font-size:1rem;text-decoration:none;white-space:nowrap;cursor:pointer;display:block;padding:.35rem 0;border-bottom:1px solid transparent}
+nav a:hover,nav summary:hover,nav a[aria-current="page"]{border-color:var(--gold);color:var(--wine)}
+.services-nav{position:relative}.services-nav summary{list-style:none}.services-nav summary::-webkit-details-marker{display:none}
+.services-nav summary::after{content:"";display:inline-block;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-.18em) rotate(45deg);width:.38em;height:.38em;margin-inline-start:.5em}
+.services-nav[open] summary::after{transform:rotate(225deg) translateY(-.05em)}
+.services-panel{z-index:3;position:absolute;inset-block-start:calc(100% + .25rem);inset-inline-start:0;background:var(--cream-solid);border:1px solid var(--gold-line);padding:.45rem 1rem;box-shadow:0 12px 24px #2c201d25;min-width:min(15rem,80vw)}
+.services-panel a{padding:.4rem 0;white-space:normal}
+.site-footer .services-panel{inset-block-start:auto;inset-block-end:calc(100% + .25rem)}
+.btn,.service-link{display:inline-block;text-align:center;text-decoration:none;min-height:44px;align-content:center;white-space:normal;padding:.6rem clamp(.8rem,2vw,2.25rem);border:1px solid transparent;color:white;background:var(--wine)}
+.btn:hover{background:#471621}.btn-outline{border-color:#e9cb82;background:#681c26;text-transform:uppercase;font-weight:700;margin-top:1rem}
+.banner{background:#2b1814}.banner img{width:100%;max-height:35rem;object-fit:contain}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;background:#fbf0e3;overflow:hidden}
+.intro-copy{padding:clamp(2rem,5vw,5rem) max(1rem, calc((100vw - 90rem)/2)) clamp(2rem,5vw,5rem) max(1rem,calc((100vw - min(90rem, calc(100vw - clamp(2rem,8vw,8rem))))/2));z-index:1}
+.intro h1{font-size:clamp(2.2rem,4.7vw,5.5rem)}.intro h1 em{color:var(--wine);font-weight:600}.intro p{max-width:35ch;margin-top:1rem}
+.place-art{background:linear-gradient(135deg,#39221f 10%,#662739 56%,#2a1713 100%)}.intro-art{margin-left:-17%;clip-path:polygon(17% 0,100% 0,100% 100%,0 100%);min-height:15rem}
+.cards{padding-block:2.5rem 1rem}.rule-title{display:flex;align-items:center;gap:1rem;text-align:center;justify-content:center;color:var(--wine);font-size:clamp(1.55rem,2.65vw,2.5rem);letter-spacing:.18em;text-transform:uppercase}
+.rule-title::before,.rule-title::after{content:"";height:1px;background:var(--gold-line);flex:1}
+.service-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2.6vw,2.5rem);margin-top:1.15rem}
+.service-cards article{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.67rem}
+.service-art{width:100%;aspect-ratio:16/9}.service-cards article:nth-child(2) .place-art{background:linear-gradient(135deg,#481a29,#4c3225)}.service-cards article:nth-child(3) .place-art{background:linear-gradient(140deg,#33231c,#72373c)}
+.service-cards h3{text-transform:uppercase;font-size:clamp(1.24rem,2.3vw,2rem)}
+.service-cards p{max-width:35ch}.service-link{margin-top:auto;background:transparent;border-color:var(--gold);color:var(--coffee);text-transform:uppercase;letter-spacing:.07em;font-size:.84rem;font-weight:700}.service-link:hover{background:#eee0cb}
+.resource-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem 1.35rem;margin-top:1.15rem;font-size:.92rem;color:var(--wine)}
+.statement{text-align:center;padding:clamp(2rem,5vw,4rem) 0}.statement h2{font-size:clamp(2rem,4.65vw,4.2rem);font-style:italic}.statement p{font-family:var(--heading);font-size:clamp(1.25rem,2.1vw,1.85rem);max-width:42ch;margin:.75rem auto 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-weight:500;font-size:clamp(.72rem,1.25vw,.95rem)}
+.cta{padding:clamp(2.25rem,4vw,3.8rem) 1rem;text-align:center;color:white;background:linear-gradient(153deg,#220e14,#651e2c 48%,#260d13)}
+.cta a:focus-visible{outline-color:white}.cta h2{font-size:clamp(2.1rem,4.7vw,4.2rem);font-style:italic;margin-top:.45rem}
+.contact{text-align:center;padding-block:2rem}.contact h2{font-size:clamp(1.6rem,2vw,2rem)}.contact p{max-width:56ch;margin:.5rem auto 0}.availability{font-size:.9rem}
+.site-footer{border-top:1px solid #b4986240}
+.biography{display:grid;grid-template-columns:minmax(0, .65fr) minmax(0,1fr);align-items:start;gap:clamp(1.8rem,4vw,4rem);padding-block:clamp(2rem,4vw,4rem)}
+.portrait img{width:100%;object-fit:contain}.portrait figcaption{margin-top:1.1rem}.portrait figcaption span{display:block;color:var(--wine);font:italic clamp(2rem,4vw,4.15rem)/1.05 var(--heading)}
+.portrait figcaption small{display:block;font-size:.82rem;text-transform:uppercase;letter-spacing:.16em}.portrait figcaption small::before,.bio-subtitle::after{content:"";display:block;width:min(8.5rem,55%);height:1px;background:var(--gold-line);margin:1rem 0}
+.bio h1{font-size:clamp(3.1rem,5.9vw,6.5rem);margin:.13em 0}.bio .eyebrow{color:var(--wine)}.bio-subtitle,.bio-quote{font:italic clamp(1.27rem,2.35vw,2rem)/1.35 var(--heading);color:var(--wine)}
+.bio p+p:not(.bio-subtitle){margin-top:1em}.bio p:not(.eyebrow,.bio-subtitle,.bio-quote){font-size:clamp(1rem,1.6vw,1.33rem)}
+@media(max-width:57rem){.head-row{flex-wrap:wrap;gap:.75rem 1.2rem}.head-row nav{order:3;width:100%;justify-content:flex-start}.head-row>.btn{margin-left:auto}.site-footer nav{order:2}.intro h1{font-size:clamp(2rem,5.7vw,4rem)}}
+@media(max-width:39rem){.intro,.biography,.service-cards{grid-template-columns:1fr}.intro-art{margin:0;min-height:0;aspect-ratio:2/1;clip-path:none}.biography{gap:1.75rem}.portrait img{width:min(100%,28rem)}.intro-copy{padding:1.65rem max(1rem,4vw)}.resource-links{flex-direction:column;align-items:center}.site-head .head-row{min-height:auto}.service-cards{row-gap:2rem}}
+@media(max-width:22rem){.brand{white-space:normal}.head-row>.btn{margin-left:0}}
+
+.service-art{object-fit:contain}.banner img{max-height:none}
