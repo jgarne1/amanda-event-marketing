@@ -1,0 +1,8 @@
+/* Home only. Leave Meet Amanda and the other pages unchanged. */
+@font-face{font-family:"Polley Bodoni";src:url("fonts/polley/bodoni-moda.ttf") format("truetype");font-style:normal;font-weight:400 900;font-display:swap}
+@font-face{font-family:"Polley Bodoni";src:url("fonts/polley/bodoni-moda-italic.ttf") format("truetype");font-style:italic;font-weight:400 900;font-display:swap}
+.home .brand{font-family:"Cormorant Garamond",Georgia,serif}
+.home .brand small,.home .head-row nav,.home .eyebrow{font-family:Baskerville,"Baskerville Old Face","Libre Baskerville",Georgia,serif}
+.home .intro h1{font-family:"Polley Bodoni",Georgia,serif;font-synthesis:none}
+.home .intro h1 em{font-weight:600;font-style:italic}
+.home .intro-art{background-image:url("assets/polley/home-laptop.webp");background-size:cover;background-position:center}
